@@ -1,15 +1,30 @@
-###02/13/2017
+# PyScopus CHANGELOG
 
-+ scopus.search() function with sort
+## 0.8rc1 - 03/15/2017
 
-Add a sort paramter in search to allow different sorting schemas.
+### Improved
+- Use requests and pandas package to improve code
 
-###03/03/2016
+### TODO
+- No api key to examine citation retrieval currently.
 
-+ Author Retrieval
+## 0.7.3 - 02/13/2017
 
-Show author metrics using <a href="http://api.elsevier.com/content/author/" target="_blank">author retrieval api</a>
+### Added (originally in 12/06/2016)
+- 'search()', which is a generic search method for documents matching the
+input keywords
 
-+ Save Content to Local
+### Removed
+- 'verbose=False' argument in API methods
 
-Save author/abstract details to local disk in CSV format
+## 0.7.2.post2 - 10/04/2016
+
+### Added
+- 'retrieve_abstract()'
+
+### Removed
+- 'search_abstract()'
+
+### Improved
+- Allow users to save xml files for both abstract and author retrieval xml files.
+- Display unicodes when searching, instead of ignoring and force them into ascii encoding.
